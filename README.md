@@ -3,7 +3,7 @@
 <br/>
 <br/>
 
-<img src="Logo.png" alt="Chordsim app icon" width="200" />
+<img src="Logo.png" alt="Chordsim app icon" width="50" />
 
 # Chordsim
 
