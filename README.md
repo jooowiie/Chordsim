@@ -3,7 +3,7 @@
 <br/>
 <br/>
 
-<img src="Logo.png" alt="Chordsim app icon" width="50" />
+<img src="Logo.png" alt="Chordsim app icon" width="700" />
 
 # Chordsim
 
@@ -29,7 +29,7 @@
   <tr>
     <td width="50%" valign="top">
 
-#### Playback
+##### Playback
 - **Search, browse and play** anything available on YouTube Music.
 - **Hi-Res lossless audio** — FLAC/ALAC from a configured module source, with YouTube Music as fallback.
 - **Gapless playback with true crossfade**, adjustable 0–12s.
@@ -39,7 +39,7 @@
 - **Background playback** via a proper foreground media session.
 - **Apple-like lyrics animation** — credit to [binimum](https://github.com/binimum/am-lyrics).
 
-#### Connectivity & Accounts
+##### Connectivity & Accounts
 - **Sign in with your Google account** for personalized content.
 - **Spotify integration** — connect your account to play your playlists and Liked Songs.
 - **Discord Rich Presence** — in-app login, live track/artist/album and progress.
